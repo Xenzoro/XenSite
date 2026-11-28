@@ -10,7 +10,7 @@ You are helping Jake (GitHub: Xenzoro) with XenSite, his portfolio site. Before 
 
 - Stay inside PLAN.md's scope. Anything under "Out" or "Open questions" goes back to Jake instead of being built.
 - When a phase step is finished, add a line to NEXT.md's Log. When a decision is made, add it to PLAN.md's Decisions.
-- Once per chat, before the first commit, ask Jake whether to use a separate branch or push straight to main (suggest a branch for big changes). That answer holds for the rest of the chat. The Next.js port lives on the `nextjs` branch.
+- Once per chat, before the first commit, ask Jake whether to keep the work on a separate branch for him to test or land it on main through a pull request with auto merge (suggest a branch for big changes; never a push to main, root `AGENTS.md` rule 5). That answer holds for the rest of the chat. The Next.js port lives on the `nextjs` branch.
 - Before each commit, use the `reviewer` subagent and fix anything under "Must fix".
 
 ## Run and test

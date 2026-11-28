@@ -60,7 +60,7 @@ Jake's personal portfolio site, hosted on Vercel (moved from GitHub Pages at the
 - Never write IPs, keys, passwords, tokens, login links or the desktop's full Tailscale name into code, commits or chats. Use placeholders.
 - Never commit `credentials.txt` (already in `.gitignore`).
 - Never read the XenDB `qwen/` folder.
-- Once per chat, before the first commit, ask Jake whether to use a separate branch or push straight to main (suggest a branch for big changes). Jake merges branches to main himself after testing.
+- Once per chat, before the first commit, ask Jake whether to keep the work on a separate branch for him to test or land it on main through a pull request with auto merge (suggest a branch for big changes; never a push to main, root `AGENTS.md` rule 5). Jake merges branches to main himself after testing.
 - `vanillaPrototype` and `failedPrototype` are snapshot branches. Never commit to them, merge them, or open pull requests for them.
 - Supabase stays read only from the site. Schema changes (like adding `slug`) are proposed to Jake first.
 
