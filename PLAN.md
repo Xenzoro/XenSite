@@ -8,7 +8,7 @@ Jake's personal portfolio site, hosted on Vercel (moved from GitHub Pages at the
 
 ## Goals
 
-- Same site, same look, noticeably faster: Lighthouse targets from the handbook (Performance 90+, others 95+).
+- Same site, same look, noticeably faster: Lighthouse targets from `docs/lighthouse.md` (Performance 90+, others 95+).
 - Pages arrive already filled in (no blank page while Supabase loads).
 - Readable project links like `/projects/blackjack`.
 - A clean base for later features: automatic project posting, project devlogs, a Fun Projects tab.
@@ -24,14 +24,14 @@ Jake's personal portfolio site, hosted on Vercel (moved from GitHub Pages at the
 
 **Out (don't build these):**
 - A redesign. Visual changes beyond what the port needs go back to Jake.
-- `portfolio.json` automation, devlogs, the Fun Projects tab and the word finder (later phases, see webdevHandbook `plans/infrastructure.md`).
+- `portfolio.json` automation, devlogs, the Fun Projects tab and the word finder (later phases).
 - Any write access to Supabase from the site, logins, or a server.
 
 ## Features
 
 | Feature | Done means | Status |
 |---|---|---|
-| Baseline | 3 Lighthouse Mobile runs of the current live site saved in the handbook, median logged | done |
+| Baseline | 3 Lighthouse Mobile runs of the current live site saved in `docs/nextjsMigration.md`, median logged | done |
 | Scaffold | Next.js App Router, TypeScript, static export, builds clean | done |
 | Layout | One navbar component (desktop and mobile), fonts through `next/font`, shared on every page | done |
 | Home | Intro, project grid with live tag search, contact card | done |
@@ -41,8 +41,8 @@ Jake's personal portfolio site, hosted on Vercel (moved from GitHub Pages at the
 | Contact | Web3Forms form works from the static site | built; a real submission is untested (Jake sends one from the live site) |
 | Code highlighting | Done at build time; no Prism scripts in the browser | done |
 | Images | Converted to WebP or AVIF with width and height set; no image over 300 KB | done |
-| Deploy | Vercel builds from the repo: main to production, other branches to previews | building |
-| After report | Lighthouse rerun, logged in the handbook's `nextjsMigration.md` | local build logged (Perf 91, A11y 100, BP 100, SEO 100); live rerun after merge |
+| Deploy | Vercel builds this repo's `main` | done |
+| After report | Lighthouse rerun, logged in `docs/nextjsMigration.md` | local build logged (Perf 91, A11y 100, BP 100, SEO 100); live rerun after merge |
 
 ## Architecture and stack
 
@@ -56,7 +56,6 @@ Jake's personal portfolio site, hosted on Vercel (moved from GitHub Pages at the
 
 ## Rules
 
-- Follow `~/projects/webdevhandbook/bestPractices.md` for web code.
 - Never write IPs, keys, passwords, tokens, login links or the desktop's full Tailscale name into code, commits or chats. Use placeholders.
 - Never commit `credentials.txt` (already in `.gitignore`).
 - Never read the XenDB `qwen/` folder.
