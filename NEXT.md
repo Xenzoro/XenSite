@@ -2,12 +2,7 @@
 
 <!-- The current handoff. Read PLAN.md first for what the project is, its scope and its rules. -->
 
-## Right now
-
-*Started 2026-11-08 4:35 PM by a Cowork chat, for one queued item only; the rest of this file is older.*
-
-**Queued**
-- Move the portfolio's tables into XenData's `portfolio` schema (PLAN.md decision, 2026-11-08). One round: in Supabase, create schema `portfolio`, move `project-cards` and `about-me` there as `project_cards` and `about_me` (their row level security policies move with them), grant `anon` usage and select only, and add `portfolio` to Data API, Exposed schemas; in `src/lib/supabase.ts`, send the header `Accept-Profile: portfolio` and use the new names. Ship the move and the code together, then rebuild on Vercel. Tests: the data requests carry `Accept-Profile: portfolio`, and a build fails loudly if a table can't be found. XenPulse did the same move (`Xenzoro/XenPulse`, commit aac9ed1).
+Open work isn't kept in this file.
 
 **Goal:** Finish the Next.js port end to end in one run, so the `nextjs` branch is ready for Jake to test and merge. Delivers every PLAN.md feature from Layout through After report.
 
@@ -59,7 +54,7 @@
 ## Stage E: check everything
 
 1. `npm run build`, then serve `out/` locally under `/XenSite` (for example `npx serve` from a folder that maps `/XenSite` to `out/`) and click through every page and every project at desktop and 375px width. Keyboard only works too.
-2. Run Lighthouse (same CLI and Mobile settings as the baseline) against the local build, 3 runs, median. Log it in the handbook's `nextjsMigration.md` XenSite section as a "Local build" row, clearly marked as not yet live. Commit the handbook straight to main.
+2. Run Lighthouse (same CLI and Mobile settings as the baseline) against the local build, 3 runs, median. Log it in `docs/nextjsMigration.md`, XenSite section as a "Local build" row, clearly marked as not yet live.
 3. Update PLAN.md's Features table statuses.
 
 ## Done when
@@ -67,7 +62,7 @@
 - Every stage is committed and pushed to `nextjs`, and `npm run lint` and `npm run build` pass on the last commit.
 - Every project has a prebuilt page, every page has a title, description and `<main>`, and no image is over 300 KB.
 - No key or Supabase URL appears in any committed file.
-- Local Lighthouse median is logged in the handbook.
+- Local Lighthouse median is logged in `docs/nextjsMigration.md`.
 
 ## Hand back to Jake
 
